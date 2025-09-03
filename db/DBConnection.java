@@ -9,9 +9,9 @@ public class DBConnection {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
             conn = DriverManager.getConnection(
-                "jdbc:mysql://localhost:3306/cityinfo", // your DB
+                "jdbc:mysql://localhost:3306/touristdb", // your DB
                 "root",                                 // your username
-                "cse1234"                    //  use your MySQL password
+                "cse"                    //  use your MySQL password
             );
         } catch (Exception e) {
             e.printStackTrace();
